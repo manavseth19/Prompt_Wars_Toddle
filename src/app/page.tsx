@@ -724,7 +724,7 @@ export default function SmartMealPlanner() {
                   </div>
 
                   {/* Meal Content Card */}
-                  <div className={`glass-card p-5 rounded-2xl ${meal.checked ? 'opacity-70 dark:opacity-60 border-emerald-500/10' : ''}`}>
+                  <div className={`glass-card p-5 rounded-2xl ${meal.checked ? 'border-emerald-500/20 bg-emerald-500/5 dark:bg-emerald-500/10' : ''}`}>
                     <div className="flex justify-between items-start gap-4">
                       <div className="flex flex-col gap-1.5">
                         <div className="flex items-center gap-2 flex-wrap">
